@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produkt und Funktionen – ClutchMetrics</title>
+<meta name="description" content="Alle Funktionen von ClutchMetrics: Utility-Heatmaps, Player Performance Tracker, Economy-Predictor, Taktik-Board, Desktop-Client und API.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<aside class="study-note" aria-label="Projekthinweis"><p style="margin:0">Studienprojekt (Daten- und Informationsrecht): ClutchMetrics ist ein fiktives Unternehmen. Es werden keine echten Bestellungen angenommen und keine Daten übertragen.</p></aside>
+
+<section id="consent" class="consent" aria-labelledby="consent-title" hidden>
+  <div class="container">
+    <h2 id="consent-title" tabindex="-1">Cookie-Einstellungen</h2>
+    <p>Wir verwenden technisch notwendige Speicher (Warenkorb, Ihre Cookie-Auswahl). Mit Ihrer Einwilligung setzen wir zusätzlich das Analyse-Tool Matomo ein, um unsere Website zu verbessern. Sie können Ihre Auswahl jederzeit im Fußbereich ändern. Details in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+    <label class="check"><input type="checkbox" id="consent-analytics"> <span>Analyse (Matomo) erlauben</span></label>
+    <div class="btn-row">
+      <button type="button" class="btn secondary" data-consent="none">Nur notwendige</button>
+      <button type="button" class="btn secondary" data-consent="custom">Auswahl speichern</button>
+      <button type="button" class="btn secondary" data-consent="all">Alle akzeptieren</button>
+    </div>
+  </div>
+</section>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" focusable="false"><path d="M48.85 17.86 A22 22 0 1 0 48.85 46.14" fill="none" stroke="#3DDC97" stroke-width="7" stroke-linecap="round"/>
+  <rect x="21" y="34" width="6" height="8" rx="1.5" fill="#E9EEF4"/>
+  <rect x="29" y="28" width="6" height="14" rx="1.5" fill="#E9EEF4"/>
+  <rect x="37" y="21" width="6" height="21" rx="1.5" fill="#FFB547"/></svg><span>Clutch<span class="m">Metrics</span></span><span class="visually-hidden"> – Startseite</span></a>
+    <nav class="main-nav" aria-label="Hauptnavigation"><ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="produkt.html" aria-current="page">Produkt</a></li>
+<li><a href="preise.html">Preise</a></li>
+<li><a href="about.html">Über uns</a></li>
+<li><a href="lizenz.html">Lizenz</a></li>
+<li><a href="kontakt.html">Kontakt</a></li>
+    </ul></nav>
+    <a class="btn secondary cart-link" href="warenkorb.html"><svg aria-hidden="true" focusable="false" class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" /> <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" /> </svg>Warenkorb <span class="count" data-cart-count>0</span><span class="visually-hidden" data-cart-label></span></a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="container">
+<h1>Das Produkt</h1>
+<p class="lead">ClutchMetrics ist eine Software-as-a-Service-Plattform mit Web-App und optionalem Desktop-Client für Windows. Sie analysiert Match-Demos taktischer Ego-Shooter, derzeit Counter-Strike&nbsp;2.</p>
+
+<h2>Funktionen im Detail</h2>
+<div class="grid cols-2">
+  <article class="card"><div class="icon"><svg aria-hidden="true" focusable="false" class="lucide lucide-flame" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /> </svg></div><h3>Utility-Heatmaps</h3>
+    <p>Wir werten jede geworfene Rauch-, Blend- und Brandgranate aus und zeigen auf einer 2D-Karte, welche Würfe gegnerische Sicht tatsächlich blockiert oder Gegner geblendet haben. Filter nach Spieler, Seite und Runde helfen dir, Standard-Utility zu verbessern.</p></article>
+  <article class="card"><div class="icon"><svg aria-hidden="true" focusable="false" class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <path d="M16 3.128a4 4 0 0 1 0 7.744" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <circle cx="9" cy="7" r="4" /> </svg></div><h3>Player Performance Tracker</h3>
+    <p>Wer holt den ersten Kill? Wir messen Entry-Success-Rates, Trade-Kills innerhalb von fünf Sekunden und wie gut ein Anchor einen Bombenplatz hält, über einzelne Matches und ganze Saisons.</p></article>
+  <article class="card"><div class="icon"><svg aria-hidden="true" focusable="false" class="lucide lucide-coins" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.744 17.736a6 6 0 1 1-7.48-7.48" /> <path d="M15 6h1v4" /> <path d="m6.134 14.768.866-.5 2 3.464" /> <circle cx="16" cy="8" r="6" /> </svg></div><h3>Economy-Predictor</h3>
+    <p>Wir verfolgen das In-Game-Geld beider Teams über das gesamte Match und schätzen, ob sich in der nächsten Runde ein Full-Buy, ein Force-Buy oder eine Eco-Runde am meisten lohnt.</p></article>
+  <article class="card"><div class="icon"><svg aria-hidden="true" focusable="false" class="lucide lucide-pen-tool" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m18 13-.654-4.736a4 4 0 00-2.756-3.266l-9.163-2.9a2 2 0 00-2.017.493l-.82.819a2 2 0 00-.492 2.017l2.9 9.163a4 4 0 003.266 2.756L13 18" /> <path d="M18.648 12.352a1.205 1.205 0 011.704 0l1.296 1.296a1.205 1.205 0 010 1.704l-6.296 6.296a1.205 1.205 0 01-1.704 0l-1.296-1.296a1.205 1.205 0 010-1.704z" /> <path d="m3 3 6.586 6.586" /> <circle cx="11" cy="11" r="2" /> </svg></div><h3>Taktik-Board</h3>
+    <p>Zeichne Laufwege, Utility und Positionen direkt auf der Karte, speichere Spielzüge als Playbook und teile sie mit deinem Team. Das Taktik-Board ist vollständig per Tastatur bedienbar und bietet eine Listenansicht aller Elemente.</p></article>
+</div>
+
+<figure style="margin-top:2rem">
+  <svg viewBox="0 0 800 360" role="img" aria-labelledby="tb-title tb-desc" class="shot" style="background:#0F151C">
+    <title id="tb-title">Illustration des Taktik-Boards</title>
+    <desc id="tb-desc">Vereinfachte Karte mit zwei Bombenplätzen. Drei mintgrüne Pfeile zeigen einen geplanten Angriff über die Mitte auf Platz B, ein orangefarbener Kreis markiert eine Rauchgranate vor dem Eingang zu B.</desc>
+    <g fill="#1C2531" stroke="#3A4757" stroke-width="2">
+      <rect x="40" y="40" width="200" height="120" rx="6"/><rect x="560" y="40" width="200" height="120" rx="6"/>
+      <rect x="40" y="220" width="180" height="110" rx="6"/><rect x="580" y="220" width="180" height="110" rx="6"/>
+      <rect x="330" y="140" width="140" height="90" rx="6"/>
+    </g>
+    <text x="130" y="110" fill="#A9B4C2" font-size="36" font-family="Space Grotesk, sans-serif" font-weight="700">A</text>
+    <text x="650" y="110" fill="#A9B4C2" font-size="36" font-family="Space Grotesk, sans-serif" font-weight="700">B</text>
+    <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3DDC97"/></marker></defs>
+    <g fill="none" stroke="#3DDC97" stroke-width="4" marker-end="url(#arr)">
+      <path d="M400 340 C400 300 420 260 500 250 S600 200 620 170"/>
+      <path d="M360 340 C340 280 470 230 560 200"/>
+      <path d="M440 340 C470 300 560 290 640 180"/>
+    </g>
+    <circle cx="545" cy="175" r="30" fill="#FFB547" fill-opacity=".35" stroke="#FFB547" stroke-width="3"/>
+  </svg>
+  <figcaption>Eigene Illustration: Planung eines Angriffs auf Bombenplatz B im Taktik-Board (fiktive Karte).</figcaption>
+</figure>
+
+<h2>Plattform und Technik</h2>
+<div class="table-wrap" role="region" tabindex="0" aria-labelledby="tbl1">
+<table>
+  <caption id="tbl1">Technische Eckdaten</caption>
+  <tbody>
+    <tr><th scope="row">Web-App</th><td>Aktuelle Versionen von Firefox, Chrome, Edge und Safari</td></tr>
+    <tr><th scope="row">Desktop-Client</th><td>Windows 10 und 11 (64 Bit); lädt Demos automatisch aus dem Spielordner hoch, wenn du das aktivierst</td></tr>
+    <tr><th scope="row">Unterstützte Spiele</th><td>Counter-Strike&nbsp;2 (Demo-Dateien im Format .dem)</td></tr>
+    <tr><th scope="row">API</th><td>REST-API für eigene Dashboards (nur Pro-Team), Rate-Limit 1.000 Anfragen pro Stunde</td></tr>
+    <tr><th scope="row">Rechenzentrum</th><td>Ausschließlich in der Europäischen Union</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Fair Play</h2>
+<p class="prose">ClutchMetrics analysiert ausschließlich bereits beendete Matches. Die Software greift nicht in das laufende Spiel ein, liest keinen Arbeitsspeicher des Spiels aus und liefert keine Echtzeit-Informationen. Sie ist damit kein Cheat und kein Hilfsmittel während eines Matches.</p>
+
+<h2>Häufige Fragen</h2>
+<details><summary>Werden auch Daten meiner Gegner verarbeitet?</summary><p>Ja. Demo-Dateien enthalten die Spielernamen und Steam-IDs aller Teilnehmenden. Wie wir damit umgehen, erklären wir in der <a href="datenschutz.html#demos">Datenschutzerklärung</a>. Gegnerische Spieler werden in geteilten Auswertungen standardmäßig pseudonymisiert.</p></details>
+<details><summary>Brauche ich den Desktop-Client?</summary><p>Nein. Alle Funktionen sind auch in der Web-App verfügbar. Der Client erspart dir nur das manuelle Hochladen.</p></details>
+<details><summary>Ab welchem Alter kann ich ClutchMetrics nutzen?</summary><p>Das kostenlose Rookie-Konto ist ab 14 Jahren möglich. Kostenpflichtige Abos können nur volljährige Personen abschließen. Details stehen in den <a href="lizenz.html#alter">Nutzungsbedingungen</a>.</p></details>
+
+<div class="btn-row"><a class="btn" href="preise.html">Zu den Preisen</a></div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="brand" aria-hidden="true"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" focusable="false"><path d="M48.85 17.86 A22 22 0 1 0 48.85 46.14" fill="none" stroke="#3DDC97" stroke-width="7" stroke-linecap="round"/>
+  <rect x="21" y="34" width="6" height="8" rx="1.5" fill="#E9EEF4"/>
+  <rect x="29" y="28" width="6" height="14" rx="1.5" fill="#E9EEF4"/>
+  <rect x="37" y="21" width="6" height="21" rx="1.5" fill="#FFB547"/></svg><span>Clutch<span class="m">Metrics</span></span></p>
+        <p>ClutchMetrics GmbH (fiktiv)<br>Beispielgasse 12/3, 1070 Wien, Österreich<br><a href="mailto:kontakt@clutchmetrics.example">kontakt@clutchmetrics.example</a></p>
+      </div>
+      <nav aria-label="Shop">
+        <h2>Shop</h2>
+        <ul><li><a href="produkt.html">Produkt</a></li><li><a href="preise.html">Preise</a></li><li><a href="warenkorb.html">Warenkorb</a></li><li><a href="about.html">Über uns &amp; Marken</a></li><li><a href="kontakt.html">Kontakt</a></li></ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutzerklärung</a></li><li><a href="lizenz.html">Lizenz &amp; Nutzungsbedingungen</a></li><li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li><li><a href="medien.html">Medien &amp; Urheberrecht</a></li>
+        <li><button type="button" class="btn secondary" style="margin-top:.5rem" data-open-consent>Cookie-Einstellungen</button></li></ul>
+      </nav>
+    </div>
+    <p class="legal-note">© 2026 ClutchMetrics GmbH (fiktiv). „ClutchMetrics“, das Bildzeichen, die Klangmarke und die Bewegungsmarke sind Marken der ClutchMetrics GmbH (fiktive Anmeldung). Counter-Strike ist eine Marke der Valve Corporation. ClutchMetrics steht in keiner Verbindung zu Valve und wird von Valve weder unterstützt noch gesponsert.</p>
+  </div>
+</footer>
+<div id="live-region" class="visually-hidden" aria-live="polite" role="status"></div>
+</body>
+</html>
