@@ -32,8 +32,8 @@ code{font-size:.9em;background:var(--surface-2);padding:.1em .35em;border-radius
 /* Fokus sichtbar (2.4.7 / 2.4.13) */
 :focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
 
-.skip-link{position:absolute;left:1rem;top:-100px;background:var(--amber);color:var(--ink);padding:.75rem 1rem;border-radius:8px;font-weight:700;z-index:100}
-.skip-link:focus{top:1rem}
+.skip-link{position:absolute;left:1rem;top:1rem;transform:translateY(-300%);background:var(--amber);color:var(--ink);padding:.75rem 1rem;border-radius:8px;font-weight:700;z-index:100}
+.skip-link:focus{transform:none}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 
 .container{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
