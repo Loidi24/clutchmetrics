@@ -1,0 +1,164 @@
+/* ClutchMetrics – Designsystem
+   Farben auf Kontrast geprüft (WCAG 2.2 AA): Text >= 4.5:1, UI-Komponenten >= 3:1 */
+@font-face{font-family:"Inter";src:url("../fonts/inter-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/inter-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/inter-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../fonts/space-grotesk-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../fonts/space-grotesk-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --ink:#0B0F14; --surface:#141B24; --surface-2:#1C2531;
+  --text:#E9EEF4; --muted:#A9B4C2; --line:#2A3646; --control:#7D8A9B;
+  --mint:#3DDC97; --amber:#FFB547; --danger:#FF8A8A;
+  --radius:14px; --maxw:1120px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--font);font-size:1.0625rem;line-height:1.65}
+img,video,svg{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--display);line-height:1.2;letter-spacing:-.01em;margin:0 0 .6em}
+h1{font-size:clamp(2rem,5vw,3.25rem);font-weight:700}
+h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin-top:2.2em}
+h3{font-size:1.25rem;font-weight:700;margin-top:1.6em}
+p,ul,ol,dl,table{margin:0 0 1.1em}
+a{color:var(--mint);text-underline-offset:.2em;text-decoration-thickness:.08em}
+a:hover{text-decoration-thickness:.16em}
+strong{font-weight:700}
+small,.muted{color:var(--muted)}
+code{font-size:.9em;background:var(--surface-2);padding:.1em .35em;border-radius:6px}
+
+/* Fokus sichtbar (2.4.7 / 2.4.13) */
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+
+.skip-link{position:absolute;left:1rem;top:-100px;background:var(--amber);color:var(--ink);padding:.75rem 1rem;border-radius:8px;font-weight:700;z-index:100}
+.skip-link:focus{top:1rem}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+
+.container{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.study-note{background:var(--surface-2);color:var(--text);font-size:.9rem;text-align:center;padding:.5rem 1rem;border-bottom:1px solid var(--line)}
+
+/* Header (nicht sticky → verdeckt keinen Fokus, 2.4.11) */
+.site-header{border-bottom:1px solid var(--line);background:var(--ink)}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;padding:1rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--text);font-family:var(--display);font-weight:700;font-size:1.35rem}
+.brand svg{width:40px;height:40px}
+.brand .m{color:var(--mint)}
+.main-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0}
+.main-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .8rem;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600}
+.main-nav a:hover{background:var(--surface-2)}
+.main-nav a[aria-current="page"]{background:var(--surface-2);box-shadow:inset 0 -3px 0 var(--mint)}
+.cart-link{margin-left:auto}
+.cart-link .count{display:inline-block;min-width:1.6em;margin-left:.35rem;padding:0 .4em;border-radius:99px;background:var(--mint);color:var(--ink);font-size:.85rem;text-align:center;font-weight:700}
+
+main{padding:2.5rem 0 4rem}
+.lead{font-size:1.2rem;color:var(--muted);max-width:60ch}
+.prose{max-width:72ch}
+.prose h2{font-size:1.5rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.3rem;border-radius:12px;border:2px solid var(--mint);background:var(--mint);color:var(--ink);font:700 1rem var(--font);text-decoration:none;cursor:pointer}
+.btn:hover{background:#6BE6B0;border-color:#6BE6B0}
+.btn.secondary{background:transparent;color:var(--mint)}
+.btn.secondary:hover{background:var(--surface-2)}
+.btn svg{width:20px;height:20px}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center;padding:1.5rem 0 2rem}
+.hero .eyebrow{color:var(--amber);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem}
+.hero figure{margin:0}
+figure{margin:0 0 1.5rem}
+figcaption{color:var(--muted);font-size:.92rem;margin-top:.6rem}
+.shot{border-radius:var(--radius);border:1px solid var(--line)}
+
+/* Karten / Raster */
+.grid{display:grid;gap:1.25rem}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.card h3{margin-top:0}
+.card .icon{width:44px;height:44px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;color:var(--mint);margin-bottom:1rem}
+.card .icon svg{width:24px;height:24px}
+
+/* Preise */
+.price-card{display:flex;flex-direction:column}
+.price-card.featured{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+.price{font-family:var(--display);font-size:2.4rem;font-weight:700;margin:.2rem 0}
+.price small{display:block;font-size:.95rem;font-family:var(--font);font-weight:400;color:var(--muted);margin-top:.2rem}
+.badge{display:inline-block;background:var(--amber);color:var(--ink);font-weight:700;font-size:.8rem;padding:.15rem .6rem;border-radius:99px;margin-bottom:.6rem;width:max-content}
+.checklist{list-style:none;padding:0;flex:1}
+.checklist li{position:relative;padding-left:1.8rem;margin-bottom:.5rem}
+.checklist li::before{content:"";position:absolute;left:0;top:.35em;width:1.05rem;height:.6rem;border-left:3px solid var(--mint);border-bottom:3px solid var(--mint);transform:rotate(-45deg) scale(.8)}
+
+/* Tabellen */
+.table-wrap{overflow-x:auto;margin-bottom:1.5rem;border:1px solid var(--line);border-radius:var(--radius)}
+table{width:100%;border-collapse:collapse;font-size:.97rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--text);background:var(--surface)}
+th,td{text-align:left;vertical-align:top;padding:.75rem 1rem;border-top:1px solid var(--line)}
+thead th{background:var(--surface-2)}
+tbody th{font-weight:600}
+
+/* Formulare */
+form .field{margin-bottom:1.2rem}
+label,legend{display:block;font-weight:600;margin-bottom:.35rem}
+.hint{display:block;color:var(--muted);font-size:.92rem;margin-bottom:.35rem;font-weight:400}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;min-height:48px;padding:.65rem .8rem;border-radius:10px;border:2px solid var(--control);background:var(--ink);color:var(--text);font:inherit}
+textarea{min-height:9rem;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{border-color:var(--amber)}
+fieldset{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin:0 0 1.2rem}
+.check{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:.8rem;font-weight:400}
+.check input{width:24px;height:24px;margin-top:.15rem;flex:none;accent-color:var(--mint)}
+.error-msg{color:var(--danger);font-weight:600;margin-top:.35rem}
+[aria-invalid="true"]{border-color:var(--danger)!important}
+.req{color:var(--amber)}
+.notice{border-left:4px solid var(--amber);background:var(--surface);padding:1rem 1.2rem;border-radius:0 var(--radius) var(--radius) 0;margin:0 0 1.5rem}
+.notice.ok{border-color:var(--mint)}
+
+/* Cookie-Hinweis: Teil des Seitenflusses, kein Overlay (2.4.11 Fokus nicht verdeckt) */
+.consent{background:var(--surface);border-bottom:1px solid var(--line)}
+.consent .container{padding-top:1.2rem;padding-bottom:1.2rem}
+.consent h2{font-size:1.2rem;margin:0 0 .4rem}
+.consent p{margin:0 0 .8rem;max-width:80ch}
+.consent .btn-row{margin-top:.5rem}
+
+/* Warenkorb */
+.cart-item{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}
+.total{font-family:var(--display);font-size:1.5rem;font-weight:700}
+
+/* Medien */
+.media-block{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
+audio{width:100%;min-height:48px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.2rem;margin-bottom:1rem}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);background:var(--surface);padding:2.5rem 0 2rem;font-size:.95rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h2{font-size:1rem;margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li a{display:inline-block;padding:.3rem 0;min-height:24px;color:var(--text)}
+.site-footer .legal-note{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted)}
+
+@media (max-width:900px){
+  .hero,.media-block{grid-template-columns:1fr}
+  .grid.cols-3,.grid.cols-4{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .grid.cols-2,.grid.cols-3,.grid.cols-4{grid-template-columns:1fr}
+  .cart-link{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Umbruch langer Wörter auf schmalen Bildschirmen (1.4.10 Reflow) */
+body{overflow-wrap:break-word}
+@media (max-width:600px){h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}}
+.grid>*,.footer-grid>*,.media-block>*,.hero>*{min-width:0}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* Widerrufsbutton im Fußbereich (§ 13a FAGG): hervorgehoben */
+.site-footer li a.btn{color:var(--ink);padding:.7rem 1.3rem}
+.site-footer li a.btn:hover{color:var(--ink)}
